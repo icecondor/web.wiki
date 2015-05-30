@@ -1,2 +1,2 @@
 
-[[ path drawing algo ]]
+[[ path drawing ]]
